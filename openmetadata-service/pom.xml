@@ -24,15 +24,15 @@
     <java.saml>2.9.0</java.saml>
     <xmlsec.version>2.3.4</xmlsec.version>
     <quartz.version>2.5.0-rc2</quartz.version>
-    <pac4j.version>5.7.0</pac4j.version>
+    <pac4j.version>5.7.10</pac4j.version>
     <maven-javadoc-plugin.version>3.6.0</maven-javadoc-plugin.version>
     <maven-source-plugin.version>3.3.1</maven-source-plugin.version>
     <socket.io-client.version>2.1.1</socket.io-client.version>
     <json-smart.version>2.5.2</json-smart.version>
     <aws.sdk.version>2.31.1</aws.sdk.version>
     <bedrock.runtime.version>2.31.1</bedrock.runtime.version>
-    <jetty.version>11.0.25</jetty.version>
-    <logback-core.version>1.5.18</logback-core.version>
+    <jetty.version>12.0.33</jetty.version>
+    <logback-core.version>1.5.34</logback-core.version>
     <logback-classic.version>1.5.18</logback-classic.version>
   </properties>
 
@@ -116,7 +116,7 @@
     <dependency>
       <groupId>com.nimbusds</groupId>
       <artifactId>nimbus-jose-jwt</artifactId>
-      <version>9.42</version>
+      <version>10.0.2</version>
     </dependency>
     <dependency>
       <groupId>org.pac4j</groupId>
@@ -479,7 +479,7 @@
     <dependency>
       <groupId>io.micrometer</groupId>
       <artifactId>micrometer-core</artifactId>
-      <version>1.14.5</version>
+      <version>1.15.12</version>
     </dependency>
 
 
@@ -587,7 +587,7 @@
     <dependency>
       <groupId>org.assertj</groupId>
       <artifactId>assertj-core</artifactId>
-      <version>3.26.3</version>
+      <version>3.27.7</version>
       <scope>test</scope>
     </dependency>
     <dependency>
@@ -634,7 +634,7 @@
     <dependency>
       <groupId>org.json</groupId>
       <artifactId>json</artifactId>
-      <version>20240303</version>
+      <version>20260719</version>
     </dependency>
     
     <dependency>
@@ -840,7 +840,7 @@
     <dependency>
       <groupId>com.mchange</groupId>
       <artifactId>c3p0</artifactId>
-      <version>0.10.1</version>
+      <version>0.14.0</version>
     </dependency>
     <dependency>
       <groupId>com.fasterxml.woodstox</groupId>
@@ -855,7 +855,7 @@
     <dependency>
       <groupId>com.google.guava</groupId>
       <artifactId>guava</artifactId>
-      <version>33.3.1-jre</version>
+      <version>33.7.2-jre</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
